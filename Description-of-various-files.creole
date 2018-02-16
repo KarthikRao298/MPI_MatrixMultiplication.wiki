@@ -1,0 +1,12 @@
+# matMul.cpp.cpp ---------: Source code of matrix multiplication using block partitioning
+# seqMatMul.cpp ----------: Source code of sequential matrix multiplication
+# matMul_weak_plots.pdf --: Speedup plots for weak scaling experiment
+# mul_strong_plots.pdf ---: Speedup plots for strong scaling experiment
+# plotMulStrong.sh -------: Script to plot the speedup for strong scaling experiment
+# plotMulWeak.sh ---------: Script to plot the speedup for weak scaling experiment
+# qMulStrong.sh ----------: Script to run the matrix multiplication with strong scaling on the cluster
+# qMulWeak.sh ------------: Script to run the matrix multiplication with weak scaling on the cluster
+# runMulStrong.sh --------: Script to execute the matrix multiplication with strong scaling
+# runMulWeak.sh ----------: Script to execute the matrix multiplication with weak scaling
+# CommonHeader.h ---------: Header file with the various macros defined
+# Makefile ---------------: Makefile for the compilation of all the .cpp files
